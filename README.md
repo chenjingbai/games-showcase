@@ -22,7 +22,7 @@
 **玩法**：每晚从 5 块原石里挑 2 块 → 出牌鉴玉 → 决定切不切、切多深 →
 加工 → 卖给买家 → 还债收摊。升级摊位解锁更漂亮的玉种。
 
-截图见仓库 `screenshots/veincut/` 目录（标题 / 牌桌 / 加工 / 顾清晏）。
+截图见[演示站截图页](https://jnl83joz-hugo-games-showcase.apps-2.websson.cloud/screenshots.html)（标题 / 牌桌 / 加工 / 顾清晏，图片内嵌于仓库 `screenshots.html`）。
 
 入口：[`veincut/`](veincut/)
 
@@ -39,7 +39,7 @@
 **操作**：方向键 / WASD 操控，Shift 加速，空格射击，H 隐藏 HUD
 （游戏内菜单有完整说明）。
 
-截图见仓库 `screenshots/neon-recon/` 目录（标题菜单 / 驾驶舱 / 极夜 / 雨天撤离）。
+截图见[演示站截图页](https://jnl83joz-hugo-games-showcase.apps-2.websson.cloud/screenshots.html)（标题菜单 / 驾驶舱 / 极夜 / 雨天撤离）。
 
 入口：[`neon-recon/`](neon-recon/)
 

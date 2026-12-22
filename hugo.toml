@@ -8,6 +8,9 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
     source = "index.html"
     target = "layouts/index.html"
   [[module.mounts]]
+    source = "screenshots.html"
+    target = "static/screenshots.html"
+  [[module.mounts]]
     source = "veincut"
     target = "static/veincut"
   [[module.mounts]]
