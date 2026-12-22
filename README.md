@@ -2,7 +2,7 @@
 
 两款打开就能玩的浏览器小游戏，纯静态、零依赖、无需安装。源码 MIT 开源。
 
-**▶ 在线演示：部署中，链接更新后见此处**
+**▶ 在线演示：[https://jnl83joz-hugo-games-showcase.apps-2.websson.cloud](https://jnl83joz-hugo-games-showcase.apps-2.websson.cloud)**（[截图页](https://jnl83joz-hugo-games-showcase.apps-2.websson.cloud/screenshots.html)）
 
 ---
 
