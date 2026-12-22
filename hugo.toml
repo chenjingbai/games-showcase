@@ -1,0 +1,15 @@
+baseURL = "/"
+languageCode = "zh-CN"
+title = "Games Showcase"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+
+[module]
+  [[module.mounts]]
+    source = "index.html"
+    target = "layouts/index.html"
+  [[module.mounts]]
+    source = "veincut"
+    target = "static/veincut"
+  [[module.mounts]]
+    source = "neon-recon"
+    target = "static/neon-recon"
