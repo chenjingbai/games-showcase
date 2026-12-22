@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陈一的游戏 · VEINCUT 玉脉 / NEON RECON</title>
+<meta name="description" content="两款浏览器小游戏：赌玉卡牌《玉脉 · VEINCUT》与科幻侦察飞行《NEON RECON》。打开就能玩，无需安装。">
+<style>
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;background:#0d1411;color:#e8f0e9}
+  header{padding:56px 20px 8px;text-align:center}
+  h1{margin:0;font-size:clamp(30px,6vw,52px);letter-spacing:.08em}
+  header p{color:#9db8a6;font-size:17px}
+  main{max-width:1080px;margin:28px auto 60px;padding:0 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+  .card{background:#15211a;border:1px solid #2a4033;border-radius:16px;overflow:hidden}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+  .body{padding:20px 22px 24px}
+  h2{margin:0 0 6px;font-size:26px}
+  .tag{color:#7fd6a4;font-size:14px;letter-spacing:.12em}
+  p{line-height:1.75;color:#c9d8cd}
+  .nums{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0;color:#e8f0e9}
+  .nums b{font-size:22px;color:#ffd97a}
+  .nums span{display:block;font-size:12px;color:#9db8a6}
+  a.play{display:inline-block;margin-top:8px;background:#1e7a4c;color:#fff;text-decoration:none;
+    padding:12px 30px;border-radius:999px;font-size:17px;font-weight:600}
+  a.play:hover{background:#27a063}
+  footer{text-align:center;color:#6f8a78;padding:0 20px 44px;font-size:14px;line-height:1.8}
+  footer a{color:#7fd6a4}
+</style>
+</head>
+<body>
+<header>
+  <h1>陈一的游戏</h1>
+  <p>两款打开就能玩的浏览器小游戏 · 无需安装 · 支持键盘与鼠标</p>
+</header>
+<main>
+  <section class="card">
+    <img src="screenshots/veincut/2-table.jpg" alt="玉脉牌桌：原石、买家出价与手牌">
+    <div class="body">
+      <div class="tag">卡牌 · 赌玉 · 债务生存</div>
+      <h2>玉脉 · VEINCUT</h2>
+      <p>夜市摊上盲选灰扑扑的原石，用鉴玉牌看透成色，一刀一刀切向 +5 神玉——
+      切涨了卖给六位各有喜好的买家，切垮了碎玉也能回收。每一刀的五种结果概率全明牌，
+      赌的是你敢不敢。三十夜，高利贷从 200 两涨到 100,000 两，还不上就收摊。</p>
+      <div class="nums">
+        <div><b>31</b><span>张卡 · 4 流派</span></div>
+        <div><b>6</b><span>位买家</span></div>
+        <div><b>17</b><span>刀切满 +5</span></div>
+        <div><b>30</b><span>夜还债</span></div>
+      </div>
+      <a class="play" href="veincut/">开始赌玉 →</a>
+    </div>
+  </section>
+  <section class="card">
+    <img src="screenshots/neon-recon/2-cockpit-neon-gate.jpg" alt="NEON RECON 驾驶舱与霓虹扫描门">
+    <div class="body">
+      <div class="tag">飞行 · 侦察 · 躲避</div>
+      <h2>NEON RECON</h2>
+      <p>驾驶侦察机潜入霓虹敌城：穿扫描门、躲探照灯与防空炮，在暴露值爆表前
+      完成五关侦察并撤离。雨、雪、雾、极夜四种天气轮换，驾驶舱仪表全是真的——
+      高度带、姿态仪、小地图，H 键一键隐藏 HUD 纯享飞行。</p>
+      <div class="nums">
+        <div><b>5</b><span>关递进</span></div>
+        <div><b>4</b><span>种天气</span></div>
+        <div><b>3</b><span>块 MFD 屏</span></div>
+        <div><b>H</b><span>隐藏 HUD</span></div>
+      </div>
+      <a class="play" href="neon-recon/">起飞侦察 →</a>
+    </div>
+  </section>
+</main>
+<footer>
+  纯静态网页游戏，源码开源（MIT）。<br>
+  <a href="https://github.com/chenjingbai/games-showcase">GitHub 仓库</a>
+</footer>
+</body>
+</html>
